@@ -1,0 +1,230 @@
+h1,
+h3,
+h2,
+button,
+span {
+	font-family: "DM Sans";
+}
+body {
+	background: #f5f7fb;
+}
+header {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	gap: 20px;
+	
+}
+
+span {
+	font-weight: 700;
+}
+.véicule {
+	color: #0066d4;
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}
+.resech {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 10px;
+}
+.proposer-trajet {
+	color: #0066d4;
+	padding: 10px;
+	border-radius: 99px;
+	border: 2px solid #0066d4;
+	background-color: #ffffff;
+}
+img {
+	width: 100%;
+}
+h1 {
+	font-weight: 900;
+	font-size: 50px;
+}
+.slogant {
+	padding: 20px;
+}
+.SNCF {
+	background-color: #c5ffc6;
+	display: flex;
+	flex-direction: column;
+	padding: 50px;
+	margin: 20px;
+	align-items: center;
+	border-radius: 30px;
+}
+.text-SNCF {
+	display: flex;
+	flex-direction: column;
+	color: #054f21;
+}
+.text-SNCF h1 {
+	margin: 0;
+}
+.text-SNCF span {
+	margin: 0;
+}
+.Rechercher-Départ-Destination {
+	border: 2px solid #0071eb;
+	border-radius: 30px;
+	margin: 20px;
+	overflow: hidden;
+}
+.Départ-Destination {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: 1fr 1fr;
+	padding: 20px;
+	gap: 30px;
+}
+.Ville {
+	display: flex;
+	flex-direction: column;
+	color: #576680;
+}
+.button-Rechercher {
+	width: 100%;
+	border: none;
+	background-color: #0071eb;
+	padding: 10px;
+	color: #ffffff;
+}
+.Destination {
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	align-items: center;
+}
+.itinéraire {
+	overflow: hidden;
+	border-radius: 30px;
+	background-color: #ffffff;
+	width: 100%;
+}
+.liste-itinéraire {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: repeat(4, 1fr);
+	width: 100%;
+	gap: 20px;
+}
+.trajet {
+	display: flex;
+	flex-direction: row;
+}
+.trajet-ville {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.trajet-durée {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin: 50px;
+	border-bottom: 2px solid #f5f7fb;
+	padding-bottom: 20px;
+}
+.prix {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin: 50px;
+}
+.arrow {
+	display: flex;
+	background-color: #0066d4;
+	align-items: center;
+	height: max-content;
+	padding: 20px;
+	border-radius: 99px;
+	align-self: center;
+}
+.prix section h1 {
+	margin: 0;
+}
+.button-trajets {
+	background-color: #0066d4;
+	border-radius: 99px;
+	color: #ffffff;
+	padding: 20px;
+	border: none;
+	display: flex;
+	align-self: center;
+	width: max-content;
+}
+.infot {
+	background: #ffffff;
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+	gap: 10px;
+}
+.infot section {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	color: #576680;
+}
+.marque {
+	color: #576680;
+}
+
+@media (min-width: 600px) {
+	header {
+		flex-direction: row;
+		padding: 10px;
+	}
+	.SNCF {
+		flex-direction: row;
+		justify-content: space-between;
+		gap: 20px;
+	}
+	.Départ-Destination {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr;
+	}
+	.liste-itinéraire {
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr 1fr;
+	}
+	.infot {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+	}
+	.infot section {
+		flex-direction: row;
+	}
+	.infot div {
+		display: flex;
+		align-items: center;
+	}
+}
+@media (min-width: 1200px) {
+	.slogant {
+		display: flex;
+		flex-direction: row;
+	}
+	.Rechercher-Départ-Destination {
+		display: flex;
+		flex-direction: row;
+	}
+	.Départ-Destination {
+		width: 80%;
+	}
+	.button-Rechercher {
+		width: 20%;
+	}
+	.liste-itinéraire {
+		grid-template-columns: repeat(4, 1fr);
+		grid-template-rows: 1fr;
+	}
+}
